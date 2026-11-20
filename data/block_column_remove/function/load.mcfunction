@@ -1,2 +1,9 @@
-scoreboard objectives add br dummy
+scoreboard objectives add br.cx dummy
+scoreboard objectives add br.cz dummy
+scoreboard objectives add br.dim dummy
+scoreboard objectives add br.init dummy
+scoreboard objectives add br.odim dummy
+scoreboard objectives add br.ox dummy
+scoreboard objectives add br.oz dummy
+scoreboard objectives add br.on dummy
 scoreboard objectives add block_column_remove trigger
