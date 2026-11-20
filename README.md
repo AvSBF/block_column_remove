@@ -8,8 +8,9 @@
 
 1. Положить папку `block_column_remove` в `<world>/datapacks/` (или zip туда же).
 2. Выполнить `/reload` либо перезапустить сервер.
-3. Включить: `/trigger block_column_remove set 1`
-4. Выключить: `/trigger block_column_remove set 0`
+3. Если пак не включился сам: `/datapack enable "file/block_column_remove"`, затем `/reload`.
+4. Включить: `/trigger block_column_remove set 1`
+5. Выключить: `/trigger block_column_remove set 0`
 
 `/trigger` принимает только целые числа. Команды с `true`/`false` не сработают.
 
